@@ -1,0 +1,32 @@
+{
+  "name": "@vaultnex-xyz/format-utils",
+  "version": "0.1.0",
+  "description": "Display formatters for Web3 UIs — token amounts, USD values, addresses",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": ["web3", "vaultnex", "formatter", "utils"],
+  "author": "VaultNex",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vaultnex-xyz/format-utils.git"
+  },
+  "homepage": "https://vaultnex.xyz",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0"
+  }
+}
